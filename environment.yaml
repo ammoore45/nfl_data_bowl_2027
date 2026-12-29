@@ -1,0 +1,13 @@
+name: data_bowl_2027
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - pillow
+  - statsmodels
+  - python-dotenv
